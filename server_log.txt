@@ -1,0 +1,169 @@
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R3, (C)2005-2019 SA-MP Team
+
+[22:25:22] 
+[22:25:22] Server Plugins
+[22:25:22] --------------
+[22:25:22]  Loading plugin: crashdetect
+[22:25:22]   Failed.
+[22:25:22]  Loading plugin: mysql
+[22:25:23]  >> plugin.mysql: R41-4 successfully loaded.
+[22:25:23]   Loaded.
+[22:25:23]  Loading plugin: streamer
+[22:25:24] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[22:25:24]   Loaded.
+[22:25:24]  Loading plugin: sscanf
+[22:25:24] 
+
+[22:25:24]  ===============================
+
+[22:25:24]       sscanf plugin loaded.     
+
+[22:25:24]          Version:  2.8.3        
+
+[22:25:24]   (c) 2018 Alex "Y_Less" Cole  
+
+[22:25:24]  ===============================
+
+[22:25:24]   Loaded.
+[22:25:24]  Loaded 3 plugins.
+
+[22:25:24] 
+[22:25:24] Filterscripts
+[22:25:24] ---------------
+[22:25:24]   Loading filterscript 'scar.amx'...
+[22:25:24]   Loaded 1 filterscripts.
+
+[22:25:24] [MySQL] Menghubungkan ke database...
+[22:25:24] [MySQL] Koneksi ke database berhasil! Menangani : 1
+[22:25:24] 
+----------------------------------
+[22:25:24]  Basic GM Mysql R41-4
+[22:25:24] ----------------------------------
+
+[22:25:24] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R3, (C)2005-2019 SA-MP Team
+
+[22:25:54] 
+[22:25:54] Server Plugins
+[22:25:54] --------------
+[22:25:54]  Loading plugin: crashdetect
+[22:25:55]   CrashDetect plugin 4.19.4
+[22:25:55]   Loaded.
+[22:25:55]  Loading plugin: mysql
+[22:25:55]  >> plugin.mysql: R41-4 successfully loaded.
+[22:25:55]   Loaded.
+[22:25:55]  Loading plugin: streamer
+[22:25:55] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[22:25:55]   Loaded.
+[22:25:55]  Loading plugin: sscanf
+[22:25:55] 
+
+[22:25:55]  ===============================
+
+[22:25:55]       sscanf plugin loaded.     
+
+[22:25:55]          Version:  2.8.3        
+
+[22:25:55]   (c) 2018 Alex "Y_Less" Cole  
+
+[22:25:55]  ===============================
+
+[22:25:55]   Loaded.
+[22:25:55]  Loaded 4 plugins.
+
+[22:25:55] 
+[22:25:55] Filterscripts
+[22:25:55] ---------------
+[22:25:55]   Loading filterscript 'scar.amx'...
+[22:25:55]   Loaded 1 filterscripts.
+
+[22:25:55] [MySQL] Menghubungkan ke database...
+[22:25:55] [MySQL] Koneksi ke database berhasil! Menangani : 1
+[22:25:55] 
+----------------------------------
+[22:25:55]  Basic GM Mysql R41-4
+[22:25:55] ----------------------------------
+
+[22:25:55] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R3, (C)2005-2019 SA-MP Team
+
+[23:12:11] 
+[23:12:11] Server Plugins
+[23:12:11] --------------
+[23:12:11]  Loading plugin: crashdetect
+[23:12:11]   CrashDetect plugin 4.19.4
+[23:12:11]   Loaded.
+[23:12:11]  Loading plugin: mysql
+[23:12:11]  >> plugin.mysql: R41-4 successfully loaded.
+[23:12:11]   Loaded.
+[23:12:11]  Loading plugin: streamer
+[23:12:11] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[23:12:11]   Loaded.
+[23:12:11]  Loading plugin: sscanf
+[23:12:12] 
+
+[23:12:12]  ===============================
+
+[23:12:12]       sscanf plugin loaded.     
+
+[23:12:12]          Version:  2.8.3        
+
+[23:12:12]   (c) 2018 Alex "Y_Less" Cole  
+
+[23:12:12]  ===============================
+
+[23:12:12]   Loaded.
+[23:12:12]  Loaded 4 plugins.
+
+[23:12:12] 
+[23:12:12] Filterscripts
+[23:12:12] ---------------
+[23:12:12]   Loading filterscript 'scar.amx'...
+[23:12:12]   Loaded 1 filterscripts.
+
+[23:12:12] [MySQL] Menghubungkan ke database...
+[23:12:12] [MySQL] Koneksi ke database berhasil! Menangani : 1
+[23:12:12] 
+----------------------------------
+[23:12:12]  Basic GM Mysql R41-4
+[23:12:12] ----------------------------------
+
+[23:12:12] Number of vehicle models: 0
+[23:12:52] [connection] incoming connection: 127.0.0.1:49584 id: 0
+[23:12:53] [join] Engkq has joined the server (0:127.0.0.1)
+[23:13:16] [debug] Run time error 3: "Stack/heap collision (insufficient stack size)"
+[23:13:16] [debug]  Stack pointer (STK) is 0x2A190, heap pointer (HEA) is 0x2AFEC
+[23:13:16] [debug] AMX backtrace:
+[23:13:16] [debug] #0 0000a1d4 in public SSCANF_OnPlayerDisconnect (playerid=0, reason=1) at D:\#ENGKQ\gtametro\gamemodes\main.pwn:98
+[23:13:16] [debug] #1 000005b4 in public OnPlayerDisconnect (playerid=0, reason=1) at D:\#ENGKQ\gtametro\pawno\include\sscanf2.inc:266
+[23:13:16] [part] Engkq has left the server (0:1)
